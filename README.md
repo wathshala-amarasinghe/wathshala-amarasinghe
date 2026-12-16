@@ -77,7 +77,7 @@ Designed EMR, HIS and financial-product interfaces, from research to developer h
 
 | Project | Focus | Technology |
 |---|---|---|
-| [Personal Portfolio](https://wathshala-amarasinghe-portfolio.vercel.app) | UI/UX case studies and professional profile | Next.js, TypeScript, Tailwind CSS, GSAP, MDX |
+| [Personal Portfolio](https://wathshalaamarasinghe.com/) | UI/UX case studies and professional profile | Next.js, TypeScript, Tailwind CSS, GSAP, MDX |
 | [KAVON.net](https://kavon-net-official.vercel.app) · [Repository](https://github.com/wathshala-amarasinghe/kavon.net) | Full-stack streetwear store with storefront, admin dashboard and checkout | Next.js, React, TypeScript, Express.js, MongoDB, Tailwind CSS |
 | [KAVON Stock Sheet](https://kavon-stock-sheet.vercel.app) · [Repository](https://github.com/wathshala-amarasinghe/kavon-stock-sheet) | Stock-order management and branded PDF generation | Next.js, TypeScript, Tailwind CSS, Supabase, shadcn/ui, React PDF |
 | [Smart Web POS v1](https://github.com/wathshala-amarasinghe/smart-web-pos-v1) | POS billing, inventory, customers, suppliers, reporting and analytics | Next.js, TypeScript, Prisma, PostgreSQL, Tailwind CSS, shadcn/ui, Redis |
@@ -123,7 +123,7 @@ pie showData
 
 I'm open to opportunities where I can contribute to user-centred design and practical software development.
 
-- [Portfolio](https://wathshala-amarasinghe-portfolio.vercel.app)
+- [Portfolio](https://wathshalaamarasinghe.com/)
 - [LinkedIn](https://www.linkedin.com/in/wathshala-amarasinghe/)
 - [GitHub](https://github.com/wathshala-amarasinghe)
 - [Email](mailto:wathshaladulashan@outlook.com)
