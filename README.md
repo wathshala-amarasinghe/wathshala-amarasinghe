@@ -9,7 +9,7 @@
 I create clear, accessible digital experiences and turn product requirements into practical software solutions.
 
 <p>
-  <a href="https://wathshala-amarasinghe-portfolio.vercel.app">
+  <a href="https://wathshalaamarasinghe.com/">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
   </a>
   <a href="https://www.linkedin.com/in/wathshala-amarasinghe/">
